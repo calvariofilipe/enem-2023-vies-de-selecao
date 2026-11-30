@@ -1,4 +1,4 @@
-# ENEM 2023 — Viés de Seleção Socioeconômico
+# Quem fica de fora? Uma análise do viés de seleção nos resultados do ENEM 2023
 
 Este repositório reúne os dados e notebooks utilizados no MVP de Análise Exploratória e Pré-processamento de Dados da pós-graduação em Ciência de Dados e Analytics da PUC-Rio.
 
