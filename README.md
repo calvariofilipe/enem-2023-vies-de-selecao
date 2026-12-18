@@ -28,7 +28,7 @@ Os arquivos preparados estão disponíveis na pasta [`dados/`](dados/).
 |---|---|
 | [`dados/`](dados/) | Os 16 arquivos CSV que compõem a base utilizada no estudo. |
 | [`ENEM_2023_Vies_de_Selecao.ipynb`](ENEM_2023_Vies_de_Selecao.ipynb) | Notebook principal, com a análise exploratória, as decisões de pré-processamento, os gráficos e a interpretação dos resultados. |
-| [`Preparacao_Microdados_ENEM_2023.ipynb`](Preparacao_Microdados_ENEM_2023.ipynb) | Notebook auxiliar que documenta como obtivemos os microdados originais e produzimos os arquivos disponíveis em `dados/`. |
+| [`Preparacao_Microdados_ENEM_2023.ipynb`](Preparacao_Microdados_ENEM_2023.ipynb) | Notebook auxiliar **opcional** que documenta como obtivemos os microdados originais e produzimos os arquivos disponíveis em `dados/`. |
 
 ## Como executar
 
